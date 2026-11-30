@@ -1,10 +1,6 @@
 <div align="center">
-
 <img src="assets/banner.svg" alt="Angelo Pirola, .NET Software Engineer, Backend &amp; Cloud. Building reliable, maintainable software with C# and .NET since 2018, from the first .NET Core 2 releases to today's cloud-ready architectures." width="100%">
-
 </div>
-
----
 
 ## 👋 About me
 

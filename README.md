@@ -21,7 +21,7 @@ I'm a .NET software engineer focused on backend development and software archite
 | [**Wiki Documentation**](https://github.com/AngeloDotNet/wiki) | Docusaurus-based documentation hub for my projects and tools |
 | [**ClaudeConfig**](https://github.com/AngeloDotNet/claude-config) | Starting repository for new projects developed with Claude Code |
 | [**SagreEventi**](https://github.com/AngeloDotNet/sagreeventi) | Offline-first PWA for Italian food festivals, with a .NET backend |
-| **Custom Identity Provider** | Identity Provider based on OpenIddict 7.9 and ASP.NET Core Identity (.NET 10 & Angular) |
+| [**Custom Identity Provider**](https://github.com/AngeloDotNet/personal.idp) | Identity Provider based on OpenIddict 7.9 and ASP.NET Core Identity (.NET 10 & Angular) |
 | [**TinyDatabaseLocalization**](https://github.com/AngeloDotNet/TinyDatabaseLocalization) | Lightweight localization library for .NET applications, backed by a database |
 
 > 📚 More repositories are available [here](https://github.com/AngeloDotNet?tab=repositories)

@@ -24,12 +24,13 @@ More recently, I have extended my work to full-stack development with Angular, a
 
 | Project | Description |
 |---|---|
-| [**Wiki Documentation**](https://github.com/AngeloDotNet/wiki) | Docusaurus-based documentation hub for my projects and tools |
 | [**ClaudeConfig**](https://github.com/AngeloDotNet/claude-config) | Starter repository for new projects developed with Claude Code, with shared rules and guardrails |
 | [**SagreEventi**](https://github.com/AngeloDotNet/sagreeventi) | Offline-first Progressive Web App for Italian food festivals, backed by a .NET API |
-| [**Custom Identity Provider**](https://github.com/AngeloDotNet/personal.idp) | Identity Provider built on OpenIddict and ASP.NET Core Identity (.NET 10 and Angular) |
 | [**TinyDatabaseLocalization**](https://github.com/AngeloDotNet/TinyDatabaseLocalization) | Lightweight localization library for .NET applications, backed by a database |
-
+<!--
+| [**Custom Identity Provider**](https://github.com/AngeloDotNet/personal.idp) | Identity Provider built on OpenIddict and ASP.NET Core Identity (.NET 10 and Angular) |
+| [**Wiki Documentation**](https://github.com/AngeloDotNet/wiki) | Docusaurus-based documentation hub for my projects and tools |
+-->
 > 📚 Browse all repositories on [GitHub](https://github.com/AngeloDotNet?tab=repositories)
 
 ---

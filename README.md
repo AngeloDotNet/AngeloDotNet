@@ -1,15 +1,21 @@
 <div align="center">
-<img src="assets/banner.svg" alt="Angelo Pirola, .NET Software Engineer, Backend &amp; Cloud. Building reliable, maintainable software with C# and .NET since 2018, from the first .NET Core 2 releases to today's cloud-ready architectures." width="100%">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
+  <img src="assets/banner-dark.svg" alt="Angelo Pirola, .NET Software Engineer, Full-Stack &amp; Cloud. Building reliable, maintainable software with C# and .NET since 2018, from the first .NET Core 2 releases to today's cloud-ready architectures." width="100%">
+</picture>
 </div>
 
 ## 👋 About me
 
-I'm a .NET software engineer focused on backend development and software architecture. I design clean APIs, integrate distributed services and share what I learn through open source projects and articles.
+I am a .NET software engineer specializing in backend development and software architecture. I design clean, well-structured APIs, integrate distributed services, and share my work and what I learn through open source projects and technical articles.
+
+More recently, I have extended my work to full-stack development with Angular, adopting an AI-assisted workflow based on Claude Code.
 
 - 📍 Based in Varese, Italy · Italian, English
-- 🔭 Building open source libraries and applications for .NET
-- 📚 Learning Blazor and ASP.NET Core GraphQL, exploring AI-assisted development and local LLM tooling
-- 🤝 Open to collaborations, pull requests are welcome
+- 🔭 Currently building open source libraries and applications for .NET
+- 📚 Currently learning Angular, Blazor and ASP.NET Core GraphQL, and exploring AI-assisted development and local LLM tooling
+- 🤝 Open to collaboration and to exchanging ideas with other professionals. Feel free to get in touch, and pull requests are always welcome
 - 🔗 Find me:&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://dev.to/angelodotnet"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/blog-dark.svg"><img src="assets/icons/blog-light.svg" alt="Blog" title="Blog" width="32" height="32" align="middle"></picture></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.linkedin.com/in/pirolaangelo/"><img src="assets/icons/linkedin.svg" alt="LinkedIn" title="LinkedIn" width="24" height="24" align="middle"></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://twitter.com/intent/follow?screen_name=angeloit87"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/x-dark.svg"><img src="assets/icons/x-light.svg" alt="X" title="X" width="23" height="23" align="middle"></picture></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://buymeacoffee.com/angelodotnet"><img src="assets/icons/buymeacoffee.svg" alt="Support me" title="Support me" width="30" height="30" align="middle"></a>
 
 ---
@@ -19,12 +25,12 @@ I'm a .NET software engineer focused on backend development and software archite
 | Project | Description |
 |---|---|
 | [**Wiki Documentation**](https://github.com/AngeloDotNet/wiki) | Docusaurus-based documentation hub for my projects and tools |
-| [**ClaudeConfig**](https://github.com/AngeloDotNet/claude-config) | Starting repository for new projects developed with Claude Code |
-| [**SagreEventi**](https://github.com/AngeloDotNet/sagreeventi) | Offline-first PWA for Italian food festivals, with a .NET backend |
-| [**Custom Identity Provider**](https://github.com/AngeloDotNet/personal.idp) | Identity Provider based on OpenIddict and ASP.NET Core Identity (.NET 10 & Angular) |
+| [**ClaudeConfig**](https://github.com/AngeloDotNet/claude-config) | Starter repository for new projects developed with Claude Code, with shared rules and guardrails |
+| [**SagreEventi**](https://github.com/AngeloDotNet/sagreeventi) | Offline-first Progressive Web App for Italian food festivals, backed by a .NET API |
+| [**Custom Identity Provider**](https://github.com/AngeloDotNet/personal.idp) | Identity Provider built on OpenIddict and ASP.NET Core Identity (.NET 10 and Angular) |
 | [**TinyDatabaseLocalization**](https://github.com/AngeloDotNet/TinyDatabaseLocalization) | Lightweight localization library for .NET applications, backed by a database |
 
-> 📚 More repositories are available [here](https://github.com/AngeloDotNet?tab=repositories)
+> 📚 Browse all repositories on [GitHub](https://github.com/AngeloDotNet?tab=repositories)
 
 ---
 

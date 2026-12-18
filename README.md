@@ -15,7 +15,8 @@ More recently, I have extended my work to full-stack development with Angular, a
 - 📍 Based in Varese, Italy · Italian, English
 - 🔭 Currently building open source libraries and applications for .NET
 - 📚 Currently learning Angular, Blazor and ASP.NET Core GraphQL, and exploring AI-assisted development and local LLM tooling
-- 🤝 Open to collaboration and to exchanging ideas with other professionals. Feel free to get in touch, and pull requests are always welcome
+- 💬 Open to collaboration and to exchanging ideas with other professionals
+- 🤝 Feel free to get in touch, and pull requests are always welcome
 - 🔗 Find me:&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://dev.to/angelodotnet"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/blog-dark.svg"><img src="assets/icons/blog-light.svg" alt="Blog" title="Blog" width="32" height="32" align="middle"></picture></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.linkedin.com/in/pirolaangelo/"><img src="assets/icons/linkedin.svg" alt="LinkedIn" title="LinkedIn" width="24" height="24" align="middle"></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://twitter.com/intent/follow?screen_name=angeloit87"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/x-dark.svg"><img src="assets/icons/x-light.svg" alt="X" title="X" width="23" height="23" align="middle"></picture></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://buymeacoffee.com/angelodotnet"><img src="assets/icons/buymeacoffee.svg" alt="Support me" title="Support me" width="30" height="30" align="middle"></a>
 
 ---

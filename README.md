@@ -28,11 +28,11 @@ More recently, I have extended my work to full-stack development with Angular, a
 | [**AppEngine**](https://github.com/AngeloDotNet/appengine) | A lightweight development engine for .NET 10, it simplifies and provides essential tools for developing web applications |
 | [**ClaudeConfig**](https://github.com/AngeloDotNet/claude-config) | Starter repository for new projects developed with Claude Code, with shared rules and guardrails |
 | [**SagreEventi**](https://github.com/AngeloDotNet/sagreeventi) | Offline-first Progressive Web App for Italian food festivals, backed by a .NET API |
-| [**TinyDatabaseLocalization**](https://github.com/AngeloDotNet/TinyDatabaseLocalization) | Lightweight localization library for .NET applications, backed by a database |
 | [**BlazorComponents**](https://github.com/AngeloDotNet/fe-blazor-components) | Blazor library of abstract components based on MudBlazor |
 | [**Wiki Documentation**](https://github.com/AngeloDotNet/wiki) | Docusaurus-based documentation hub for my projects and tools |
 <!--
 | [**Custom Identity Provider**](https://github.com/AngeloDotNet/personal.idp) | Identity Provider built on OpenIddict and ASP.NET Core Identity (.NET 10 and Angular) |
+| [**TinyDatabaseLocalization**](https://github.com/AngeloDotNet/TinyDatabaseLocalization) | Lightweight localization library for .NET applications, backed by a database |
 -->
 > 📚 Browse all repositories on [GitHub](https://github.com/AngeloDotNet?tab=repositories)
 

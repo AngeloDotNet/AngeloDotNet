@@ -25,7 +25,7 @@ More recently, I have extended my work to full-stack development with Angular, a
 
 | Project | Description |
 |---|---|
-| [**AppEngine**](https://github.com/AngeloDotNet/appengine) | A lightweight engine for .NET 10, it simplifies and provides essential tools for developing web applications |
+| [**AppEngine**](https://github.com/AngeloDotNet/appengine) | A lightweight engine for .NET 10, it simplifies and provides essential tools for developing web apps |
 | [**ClaudeConfig**](https://github.com/AngeloDotNet/claude-config) | Starter repository for new projects developed with Claude Code, with shared rules and guardrails |
 | [**SagreEventi**](https://github.com/AngeloDotNet/sagreeventi) | Offline-first Progressive Web App for Italian food festivals, backed by a .NET API |
 | [**BlazorComponents**](https://github.com/AngeloDotNet/fe-blazor-components) | Blazor library of abstract components based on MudBlazor |

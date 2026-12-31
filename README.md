@@ -98,9 +98,9 @@ More recently, I have extended my work to full-stack development with Angular, a
 ## 📝 Latest blog posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Claude config 3.9.0: Angular Material replaces PrimeNG](https://dev.to/angelodotnet/claude-config-390-angular-material-replaces-primeng-1pj5)
 - [Claude config 3.8.0: tools to see what the kit is doing](https://dev.to/angelodotnet/claude-config-380-tools-to-see-what-the-kit-is-doing-63h)
 - [Claude config 3.7.0: rules that update themselves and guardrails that are harder to bypass](https://dev.to/angelodotnet/claude-config-1899)
 - [Claude config: writing about my rules exposed six inconsistencies](https://dev.to/angelodotnet/claude-config-writing-about-my-rules-exposed-six-inconsistencies-8md)
 - [Claude config 3.1.0: what changed since 1.14.0 and how to upgrade](https://dev.to/angelodotnet/claude-config-310-what-changed-since-1140-and-how-to-upgrade-27k3)
-- [Claude config: my rules were too heavy for small projects, so I added profiles](https://dev.to/angelodotnet/claude-config-my-rules-were-too-heavy-for-small-projects-so-i-added-profiles-30f6)
 <!-- BLOG-POST-LIST:END -->
